@@ -5,6 +5,14 @@
         <item>
             <title>1.4.0</title>
             <pubDate>Sat, 17 Oct 2026 23:06:27 +0300</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://downloads.remotetap.app/releases/RemoteTap.dmg" length="5991446" type="application/octet-stream" sparkle:edSignature="qdy8rORSCEeUMb/gKCVt5AZVXAaAzNyQ7iZ9+wmj4o2Lsq43uC1IYdP3BVgpQ03nm1mx1QePxTLCTB3e5tWRDg=="/>
+        </item>
+        <item>
+            <title>1.4.0</title>
+            <pubDate>Sat, 17 Oct 2026 23:06:27 +0300</pubDate>
             <sparkle:version>4</sparkle:version>
             <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.6</sparkle:minimumSystemVersion>
